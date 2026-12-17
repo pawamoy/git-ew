@@ -32,7 +32,7 @@ from sqlalchemy.orm import selectinload
 from git_ew._internal.models import Base, Configuration, EmailSource, Message, Thread
 
 if TYPE_CHECKING:
-    from collections.abc import AsyncIterator
+    from collections.abc import AsyncGenerator
 
 
 class Database:
@@ -55,7 +55,7 @@ class Database:
             await conn.run_sync(Base.metadata.create_all)
 
     @asynccontextmanager
-    async def session(self) -> AsyncIterator[AsyncSession]:
+    async def session(self) -> AsyncGenerator[AsyncSession]:
         """Get a database session."""
         async with self.session_maker() as session:
             try:

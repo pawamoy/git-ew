@@ -43,7 +43,7 @@ from git_ew._internal.sync import sync_all_sources
 from git_ew._internal.thread_utils import build_thread_tree, thread_to_nested_structure
 
 if TYPE_CHECKING:
-    from collections.abc import AsyncIterator
+    from collections.abc import AsyncGenerator
 
 
 class _ReplySource(Protocol):
@@ -62,7 +62,7 @@ db: Database | None = None
 
 
 @asynccontextmanager
-async def lifespan(app: FastAPI) -> AsyncIterator[None]:  # noqa: ARG001
+async def lifespan(app: FastAPI) -> AsyncGenerator[None]:  # noqa: ARG001
     """Application lifespan manager."""
     global db  # noqa: PLW0603
     db = Database()
