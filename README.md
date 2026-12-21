@@ -1,3 +1,4 @@
+<!-- --8<-- [start:overview] -->
 # git-ew
 
 [![ci](https://github.com/pawamoy/git-ew/workflows/ci/badge.svg)](https://github.com/pawamoy/git-ew/actions?query=workflow%3Aci)
@@ -13,7 +14,11 @@ Git Email Workflow - A GitHub-like web interface for email-based git workflows
 
 **git-ew** provides a GitHub-style web interface for email-based git workflows. It organizes emails into threads, handles infinite nesting, and allows posting comments via plain-text emails.
 
-![screenshot](https://github.com/user-attachments/assets/d94cdee4-898f-4f1f-be0e-c513714508e6)
+<!-- --8<-- [end:overview] -->
+
+![screenshot](docs/assets/img/screenshot.png)
+
+<!-- --8<-- [start:details] -->
 
 ### Features
 
@@ -359,3 +364,5 @@ And 4 more private sponsors.
 And 22 more private sponsors.
 
 *All my sponsors are displayed here. Their interest in this specific project may vary.*
+
+<!-- --8<-- [end:details] -->
